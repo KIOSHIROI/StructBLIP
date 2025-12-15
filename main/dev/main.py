@@ -14,17 +14,8 @@ import torch
 from torch.utils.data import Dataset, DataLoader
 from PIL import Image
 
-import time
-
-
-local_time = time.localtime(time.time())
-formatted_time = time.strftime('%Y%m%d%H%M%S', local_time)
-
 # device 
-if torch.cuda.is_available():
-    device = torch.device("cuda")
-else:
-    device = torch.device("cpu")
+device = torch.device("cuda") if torch.cuda.is_available() else torch.device("cpu")
 
 # GQADataset - todo: check
 class GQADataset(Dataset):
@@ -109,9 +100,7 @@ with open(cfg["data"]["neg_graph_path"], "rb") as f:
 if cfg["train"]["use_graph_encoder"]:
     if cfg["train"]["graph_encoder_type"].lower() == "gat":
         from graph_encoder.GATEncoder import GATEncoder
-        graph_encoder = GATEncoder(
-            num_relations=num_relations
-        ).to(device)
+        graph_encoder = GATEncoder(num_relations=num_relations).to(device)
     elif cfg["train"]["graph_encoder_type"].lower() == "gatv2":
         from graph_encoder.GATv2Encoder import GATv2Encoder
         graph_encoder = GATv2Encoder().to(device)

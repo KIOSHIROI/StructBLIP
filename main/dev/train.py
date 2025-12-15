@@ -1,3 +1,4 @@
+# OUTDATED. dev date: before 2025-12-15
 # 1. 镜像环境配置
 import os
 

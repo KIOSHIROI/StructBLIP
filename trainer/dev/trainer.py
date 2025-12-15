@@ -3,7 +3,7 @@ import torch
 from torch.optim import AdamW
 from tqdm.auto import tqdm
 import time
-import torch.nn.functional as F  # 加 F fo
+import torch.nn.functional as F
 import torch.amp as amp
 from torch.utils.tensorboard import SummaryWriter
 

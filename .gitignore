@@ -1,0 +1,7 @@
+*.zip
+
+# dataset contents
+data/datasets/gqa/contents
+data/datasets/vg/contents
+
+.DS_Store

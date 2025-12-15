@@ -1,0 +1,1 @@
+中国地区使用huggingface镜像hf-mirror

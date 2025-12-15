@@ -1,0 +1,26 @@
+# graph encoder
+use_graph_encoder: true
+graph_encoder_type: "gatv2"
+
+# graph encoder config
+gat:
+  - edge_dim: 64
+
+# loss function
+use_l_graph: true
+use_l_graph_neg: true
+
+# loss function type
+l_gtaph_type: "mse"
+l_neg_type: "bce"
+
+# loss function hyperparams
+lambda_g: 0.05
+lambda_n: 0.05
+
+# hyperparams
+lr: 1e-5
+n_epochs: 1
+batch_size: 4
+accumulation_steps: 1
+

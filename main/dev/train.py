@@ -1,12 +1,6 @@
 # 1. 镜像环境配置
 import os
-os.environ["HF_ENDPOINT"] = "https://hf-mirror.com"
 
-hf_cache_dir = "/media/disk/Backup/04drive/13hias/project178/cache178"
-os.environ["HF_HOME"] = hf_cache_dir
-os.environ["TRANSFORMERS_CACHE"] = os.path.join(hf_cache_dir, "transformers")
-os.environ["HF_DATASETS_CACHE"] = os.path.join(hf_cache_dir, "datasets")
-os.environ["HUGGINGFACE_HUB_CACHE"] = os.path.join(hf_cache_dir, "hub")
 
 import warnings
 warnings.filterwarnings("ignore")

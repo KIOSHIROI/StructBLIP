@@ -1,0 +1,1 @@
+python3 -m pip install -r requirements.txt && python3 -m pip install --no-deps salesforce-lavis==1.0.2

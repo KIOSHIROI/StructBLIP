@@ -1,0 +1,7 @@
+openai-clip==1.0.1
+pyyaml
+torch
+torchvision
+torch_geometric
+peft
+tensorboard
